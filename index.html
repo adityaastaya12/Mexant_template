@@ -4,531 +4,397 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Aditya Astaya | Software Developer Portfolio</title>
-
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="image/profile.png">
+    <title>Mexant Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+    <link rel="stylesheet" href="index.css">
 
 </head>
 
 <body>
-
-    <!-- ================= NAVBAR ================= -->
-
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-
-        <div class="container">
-
-            <a class="navbar-brand logo" href="#Home">
-                Aditya Astaya<span></span>
-            </a>
-
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
-                aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
-
-                <span class="navbar-toggler-icon"></span>
-
-            </button>
-
-            <div class="collapse navbar-collapse" id="mainNavbar">
-
-                <ul class="navbar-nav ms-auto nav-link">
-
-                    <li class="nav-item">
-                        <a href="#Home" class="nav-link-item">Home</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a href="#Skills" class="nav-link-item">Skills</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a href="#Projects" class="nav-link-item">Projects</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a href="#Certificate" class="nav-link-item">Certificates</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a href="#Reward" class="nav-link-item">Rewards</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a href="#Contact" class="nav-link-item">Contact</a>
-                    </li>
-
-                </ul>
-
+    <!-- Header -->
+    <header class="fixed-top">
+        <nav class="navbar navbar-expand-lg navbar-light  ">
+            <div class="container-fluid" style="background-color:#212741;">
+                <a class="navbar-brand" href="#logo">
+                    <img src="logo.png" alt="" srcset=""></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 me-3 d-flex align-items-center">
+                        <li class="nav-item"><a class="nav-link " href="#home">HOME</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#service">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#page">Page</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#testimonial">Testimonial</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact"><button class="btn  "
+                                    style="background-color: #43ba7f;color: white;font-weight: 700;padding: 10px 20px;">Contact
+                                    Support</button></a></li>
+                    </ul>
+                </div>
             </div>
+        </nav>
+    </header>
 
+
+    <!-- Home Carousel -->
+    <div id="home" class="carousel slide " data-bs-ride="carousel" style="margin-top: 100px;">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#Home" data-bs-slide-to="0" class="active"
+                aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#Home" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#Home" data-bs-slide-to="2" aria-label="Slide 3"></button>
         </div>
-
-    </nav>
-
-
-    <!-- ================= HERO SECTION ================= -->
-
-    <section id="Home" class="Hero">
-
-        <div class="container">
-
-            <div class="row align-items-center">
-
-                <div class="col-lg-7 col-md-12">
-
-                    <div class="Hero-content">
-
-                        <span class="hero-tag">
-                            Welcome to my portfolio
-                        </span>
-
-                        <h1>
-                            Aspiring Software Engineer
-                        </h1>
-
-                        <h3>
-                            Hi, I'm <span>Aditya Astaya</span>
-                        </h3>
-                        <p class="about-text">
-                            Hello! I'm <strong>Aditya Asthaya</strong>, a final-year Bachelor of Computer Applications
-                            (BCA) student with a strong interest in web development and software engineering. I have a
-                            good foundation in HTML, CSS, JavaScript, and Bootstrap, along with knowledge of PHP,
-                            Python, SQL, and AngularJS. I enjoy creating responsive user-friendly, and visually
-                            appealing websites and have worked on practical projects that have helped me improve my
-                            technical and problem-solving skills. I am passionate about learning new technologies,
-                            exploring innovative ideas, and building real-world applications. My goal is to grow as a
-                            Software Developer, gain industry experience, and contribute to meaningful projects.
-                        </p>
-
-                        <div class="hero-buttons">
-
-                            <a href="#Contact" class="cta-button">
-                                Let's Connect
-                            </a>
-
-                            <a href="Aditya  Astaya Final Resume .pdf" class="outline-button" download>
-                                <i class="fa-solid fa-download"></i>
-                                Download Resume
-                            </a>
-
-                        </div>
-
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="slider1.jpg" alt="" srcset="" class="d-block w-100 homeimg1" alt="Business Upgrade">
+                <div class="carousel-caption textbox text-start ">
+                    <h2 class="text0"><strong>Get <span>ready</span> for your<br>business <br> & upgrade <span>all
+                                aspects</span> </strong></h2>
+                    <p class="mt-3">Mexant HTML5 Template is provided for free of charge. This layout is based on
+                        Boostrap 5 CSS framework. Anyone can download and edit for any professional website. Thank you
+                        for visiting TemplateMo website.</p>
+                    <div class="mt-3">
+                        <button class="btn  btn-success button1 ">Discover More</button>
+                        <button class="  button2">Contact Us</button>
                     </div>
-
                 </div>
-
-
-                <div class="col-lg-5 col-md-12">
-
-                    <div class="Hero-image">
-
-                        <img src="image/profile.png" alt="Aditya Astaya Profile" class="Profile-img">
-
+            </div>
+            <div class="carousel-item">
+                <img src="slider2.jpg" alt="" srcset="" class="d-block w-100 homeimg1" alt="Digital Currency">
+                <div class="carousel-caption textbox2 text-start">
+                    <h2 class="text0 "><strong> <span>Digital</span> Currency for<br>you <br> & Best <span>Crypto</span>
+                            Tips</strong></h2>
+                    <p class="mt-3 textp">You will see a bunch of free CSS templates when you search on Google.
+                        TemplateMo website is probably the best one because it is 100% free. It does not ask you
+                        anything in return. You have total freedom to use any template for any purpose.</p>
+                    <div class="mt-3">
+                        <button class="btn btn-primary me-2 button1">Discover More</button>
+                        <button class="btn btn-secondary button2">Contact Us</button>
                     </div>
-
                 </div>
-
             </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= SKILLS SECTION ================= -->
-
-    <section id="Skills" class="skill">
-
-        <div class="container">
-
-            <h2>My Skills</h2>
-
-            <p class="section-subtitle">
-                Technologies and tools I work with
-            </p>
-
-            <div class="skill-grid">
-
-                <div class="skill-card">
-                    <i class="fa-brands fa-html5"></i>
-                    <h4>HTML5</h4>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-brands fa-css3-alt"></i>
-                    <h4>CSS3</h4>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-brands fa-js"></i>
-                    <h4>JavaScript</h4>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-brands fa-bootstrap"></i>
-                    <h4>Bootstrap</h4>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-brands fa-github"></i>
-                    <h4>GitHub</h4>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-solid fa-database"></i>
-                    <h4>SQL</h4>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-brands fa-microsoft"></i>
-                    <h4>MS Office</h4>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                    <h4>SEO</h4>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-brands fa-php"></i>
-                    <h4>PHP</h4>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-brands fa-java"></i>
-                    <h4>Java Basics</h4>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-brands fa-python"></i>
-                    <h4>Python</h4>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-brands fa-angular"></i>
-                    <h4>Angular Basics</h4>
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= PROJECTS SECTION ================= -->
-
-    <section id="Projects" class="Project">
-
-        <div class="container">
-
-            <h2>My Projects</h2>
-
-            <p class="section-subtitle">
-                Some of my internship and practice projects
-            </p>
-
-
-            <!-- Resume -->
-
-            <div class="project-card">
-
-                <h3>
-                    <i class="fa-solid fa-file-pdf"></i>
-                    My Resume
-                </h3>
-
-                <iframe src="Aditya Astaya Resume.pdf" title="My Resume">
-                </iframe>
-
-                <a href="Aditya Astaya Resume.pdf" class="project-button" download>
-                    <i class="fa-solid fa-download"></i>
-                    Download Resume
-                </a>
-
-            </div>
-
-
-            <!-- Project 1 -->
-
-            <div class="project-card">
-
-                <h3>Mexant Template</h3>
-
-                <iframe src="https://adityaastaya12.github.io/Mexant_template/" title="Mexant Project">
-                </iframe>
-
-                <a href="https://adityaastaya12.github.io/Mexant_template/" target="_blank" rel="noopener noreferrer"
-                    class="project-button">
-                    View Project
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-
-            </div>
-
-
-            <!-- Project 2 -->
-
-            <div class="project-card">
-
-                <h3>Kool Form Pack</h3>
-
-                <iframe src="https://adityaastaya12.github.io/kool-form-pack/" title="Kool Form Pack Project">
-                </iframe>
-
-                <a href="https://adityaastaya12.github.io/kool-form-pack/" target="_blank" rel="noopener noreferrer"
-                    class="project-button">
-                    View Project
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-
-            </div>
-
-
-            <!-- Project 3 -->
-
-            <div class="project-card">
-
-                <h3>ListRace Template</h3>
-
-                <iframe src="https://adityaastaya12.github.io/list-race/#explore" title="ListRace Project">
-                </iframe>
-
-                <a href="https://adityaastaya12.github.io/list-race/#explore" target="_blank" rel="noopener noreferrer"
-                    class="project-button">
-                    View Project
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= CERTIFICATES SECTION ================= -->
-
-    <section id="Certificate" class="Certificate">
-
-        <div class="container">
-
-            <h2>Certificates</h2>
-
-            <p class="section-subtitle">
-                My educational and professional achievements
-            </p>
-
-            <div class="document-card">
-
-                <iframe src="Education Certificate .pdf" title="Education Certificate">
-                </iframe>
-
-                <a href="Education Certificate .pdf" class="project-button" download>
-                    <i class="fa-solid fa-download"></i>
-                    Download Certificate
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= REWARDS SECTION ================= -->
-
-    <section id="Reward" class="Reward">
-
-        <div class="container">
-
-            <h2>Rewards & Achievements</h2>
-
-            <p class="section-subtitle">
-                My activities, participation and achievements
-            </p>
-
-            <div class="document-card">
-
-                <iframe src="Activity Certificates And Rewards .pdf" title="Rewards and Achievements">
-                </iframe>
-
-                <a href="Activity Certificates And Rewards .pdf" class="project-button" download>
-                    <i class="fa-solid fa-download"></i>
-                    Download Rewards
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= CONTACT SECTION ================= -->
-
-    <section id="Contact" class="Contact">
-
-        <div class="container">
-
-            <h2>Contact Me</h2>
-
-            <p class="section-subtitle">
-                Feel free to connect with me
-            </p>
-
-            <div class="row align-items-center">
-
-                <div class="col-lg-6 col-md-12">
-
-                    <div class="contactInfo">
-
-                        <div class="contact-box">
-
-                            <i class="fa-solid fa-user"></i>
-
-                            <div>
-                                <h4>Full Name</h4>
-                                <p>Aditya Astaya</p>
-                            </div>
-
-                        </div>
-
-
-                        <div class="contact-box">
-
-                            <i class="fa-solid fa-envelope"></i>
-
-                            <div>
-                                <h4>Email</h4>
-
-                                <a href="mailto:adityaastya6@gmail.com">
-                                    adityaastya6@gmail.com
-                                </a>
-                            </div>
-
-                        </div>
-
-
-                        <div class="contact-box">
-
-                            <i class="fa-solid fa-phone"></i>
-
-                            <div>
-                                <h4>Contact Number</h4>
-
-                                <a href="tel:+917389298598">
-                                    73892 98598
-                                </a>
-                            </div>
-
-                        </div>
-
-
-                        <div class="contact-box">
-
-                            <i class="fa-brands fa-linkedin"></i>
-
-                            <div>
-                                <h4>LinkedIn</h4>
-
-                                <a href="https://www.linkedin.com/in/aditya-astaya-091506373/" target="_blank"
-                                    rel="noopener noreferrer">
-                                    Visit My LinkedIn Profile
-                                </a>
-                            </div>
-
-                        </div>
-
-
-                        <div class="contact-box">
-
-                            <i class="fa-brands fa-github"></i>
-
-                            <div>
-                                <h4>GitHub</h4>
-
-                                <a href="https://github.com/adityaastaya12" target="_blank" rel="noopener noreferrer">
-                                    Visit My GitHub
-                                </a>
-                            </div>
-
-                        </div>
-
+            <div class="carousel-item">
+                <img src="slider3.jpg" alt="" srcset="" class="d-block w-100 homeimg1" alt="Crypto Services">
+                <div class="carousel-caption textbox3 text-start">
+                    <h2 class="text0"><strong>Best One in Town<br>& Crypto <span>Services</span></strong></h2>
+                    <p class="mt-3 textp1">When you browse through different tags on TemplateMo website, you can see a
+                        variety of CSS templates which are responsive website designs for different individual needs.
+                        Please tell your friends about our website. Thank you. </p>
+                    <div class="mt-3">
+                        <button class="btn btn-primary me-2 button1">Discover More</button>
+                        <button class="btn btn-secondary button2">Contact Us</button>
                     </div>
-
                 </div>
-
-
-                <div class="col-lg-6 col-md-12">
-
-                    <div class="contact-img">
-
-                        <img src="image/Aditya.png" alt="Aditya Astaya">
-
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#Home" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#Home" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <!-- Services -->
+    <div class="service container" id="service">
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+            <div class="col">
+                <div class="card h-100 shadow">
+                    <div class="card-body service-item">
+                        <i class="fa fa-archive firsticon"></i>
+                        <div>
+                            <h4 class="service1">CSS Templates</h4>
+                            <p class="service1">TemplateMo website is the best for you to explore and download free
+                                website templates.
+                            </p>
+                        </div>
                     </div>
-
                 </div>
-
             </div>
-
+            <div class="col">
+                <div class="card h-100 shadow">
+                    <div class="card-body service-item">
+                        <i class="fa fa-cloud firsticon"></i>
+                        <div>
+                            <h4 class="service1">HTML5 Web Pages</h4>
+                            <p class="service1">Templates are based on Bootstrap 5 CSS framework.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow">
+                    <div class="card-body service-item">
+                        <i class="fa fa-archive firsticon"></i>
+                        <div>
+                            <h4 class="service1">Responsive Designs</h4>
+                            <p class="service1">All of our CSS templates are 100% free to use.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow">
+                    <div class="card-body service-item">
+                        <i class="fa fa-suitcase firsticon"></i>
+                        <div>
+                            <h4 class="service1">Mobile and Tablet ready!</h4>
+                            <p class="service1">Our HTML CSS templates are well-tested on mobile.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow">
+                    <div class="card-body service-item">
+                        <i class="fa fa-cloud firsticon"></i>
+                        <div>
+                            <h4 class="service1">Fast Customer Supports</h4>
+                            <p class="service1">Contact us if you have any question or concern.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow">
+                    <div class="card-body service-item">
+                        <i class="fa fa-puzzle-piece firsticon"></i>
+                        <div>
+                            <h4 class="service1">Fully Customizable</h4>
+                            <p class="service1">Suggestion about new templates welcomed.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
 
-    </section>
-
-
-    <!-- ================= FOOTER ================= -->
-
-    <footer class="footer">
-
-        <div class="container">
-
-            <h3>Aditya Astaya</h3>
-
-            <p>
-                Aspiring Software Engineer | Frontend Developer
-            </p>
-
-            <div class="social-links">
-
-                <a href="https://github.com/adityaastaya12" target="_blank" rel="noopener noreferrer">
-                    <i class="fa-brands fa-github"></i>
-                </a>
-
-                <a href="https://www.linkedin.com/in/aditya-astaya-091506373/" target="_blank"
-                    rel="noopener noreferrer">
-                    <i class="fa-brands fa-linkedin"></i>
-                </a>
-
-                <a href="mailto:adityaastya6@gmail.com">
-                    <i class="fa-solid fa-envelope"></i>
-                </a>
-
+    </div>
+    <div class="servicebg mt-5">
+        <div class="card text-bg-dark">
+            <img src="back.jpg" alt="" srcset="" class="card-img serviceimage" alt="Business Solutions">
+            <div class="card-img-overlay d-flex align-items-center">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-5">
+                            <h4>Business Solutions and Crypto Investments</h4>
+                        </div>
+                        <div class="col-md-7 text-md-end">
+                            <button class="btn btn-primary me-2">Discover More</button>
+                            <button class="btn btn-secondary">Contact Us</button>
+                        </div>
+                    </div>
+                </div>
             </div>
-
-
         </div>
-
-    </footer>
-
-
-    <!-- Bootstrap JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
-
-    <!-- Custom JavaScript -->
-    <script src="script.js"></script>
-
+    </div>
+    <!-- About -->
+    <div id="about" class="about container">
+        <h5>ABOUT US</h5>
+        <h3><b>Know Us Better</b></h3>
+        <div class="row mt-4">
+            <div class="col-md-8">
+                <div class="btn mb-3" role="group">
+                    <button class="btn btn-outline-primary shadow-sm p-3 mb-5 bg-body-tertiary rounded WebDesign">Web
+                        Design</button>
+                    <button
+                        class="btn btn-outline-primary shadow-sm p-3 mb-5 bg-body-tertiary rounded Graphics">Graphics</button>
+                    <button class="btn btn-outline-primary  shadow-sm p-3 mb-5 bg-body-tertiary rounded WebCoding">Web
+                        Coding</button>
+                </div>
+                <div class="table-responsive">
+                    <table class="table table-striped table1">
+                        <thead>
+                            <tr>
+                                <th>Project Title</th>
+                                <th>Budget</th>
+                                <th>Estimated</th>
+                                <th>Technology</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Website Redesign</td>
+                                <td>$1,500 to $2,200</td>
+                                <td>2022 Dec 12</td>
+                                <td>Web Biz</td>
+                            </tr>
+                            <tr>
+                                <td>Website Renovation</td>
+                                <td>$2,500 to $3,600</td>
+                                <td>2022 Dec 10</td>
+                                <td>Online Ads</td>
+                            </tr>
+                            <tr>
+                                <td>Marketing Plan</td>
+                                <td>$2,500 to $4,200</td>
+                                <td>2022 Dec 8</td>
+                                <td>Web Biz</td>
+                            </tr>
+                            <tr>
+                                <td>All-new Website</td>
+                                <td>$3,000 to $6,600</td>
+                                <td>2022 Dec 2</td>
+                                <td>Web Presence</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="col-md-4 text-start">
+                <h6 class="about2">Please tell us about your idea and how you want it to be . </h6>
+                <p style="padding-top: 50px;"> You are allowed to use this template for your websites. You are NOT
+                    allowed to redistribute the template ZIP file on any other template websites.</p>
+                <p style="padding-top: 30px;"> Thank you for downloading and using our templates. Please tell your
+                    friends about our website.</p>
+                <button class="btn btn-primary">Discover More</button>
+            </div>
+        </div>
+    </div>
+    <!-- Contact Form -->
+    <div id="page" class="carousel slide">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div style="background-color: rgb(6, 18, 73);">
+                    <img src="calculator-bg.jpg" alt="" srcset="" class="d-block w-100 lastimage" alt="Financial Plan"
+                        style="opacity: 0.3;">
+                </div>
+                <div class="carousel-caption" style="width: 90%; margin-left: -100px;">
+                    <div class="container">
+                        <div class="row " style="margin-bottom: 10px; ">
+                            <div class="col-md-6 text-center text-md-start">
+                                <img src="calculator-image.png" alt="" class="img-fluid mb-3 " alt="Calculator"
+                                    style="max-width: 600px;">
+                            </div>
+                            <div class="col-md-6 text-start" style="width: 50%;padding-left: 100px;padding-top: 100px;">
+                                <p style="color: rgb(240, 92, 34);font-size: 25px;"><b>Your Freedom</b></p>
+                                <h3 class="text-start" style="color: white;font-size: 40px;">Get a Financial Plan</h3>
+                                <form class="mt-3">
+                                    <div class="row g-3 text-start">
+                                        <div class="col-12 col-md-6">
+                                            <label for="name" class="form-label">Name</label>
+                                            <input type="text" class="form-control" id="name">
+                                        </div>
+                                        <div class="col-12 col-md-6">
+                                            <label for="email" class="form-label">Email</label>
+                                            <input type="email" class="form-control" id="email">
+                                        </div>
+                                        <div class="col- col-md-">
+                                            <label for="email" class="form-label">Subject</label>
+                                            <input type="email" class="form-control" id="email">
+                                        </div>
+                                        <div class="col- col-md-">
+                                            <label for="email" class="form-label">Your Reason</label><br>
+                                            <select class="form-select" aria-label="Default select example">
+                                                <option selected>choose an option</option>
+                                                <option value="1">Online Banking</option>
+                                                <option value="2">Financial Control</option>
+                                                <option value="3">Yearly Profit</option>
+                                                <option value="3">Crypto Investmet</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonials -->
+    <div class="container" id="testimonial">
+        <h4 class="text-centerv aboutheadig"><b> TESTIMONIALS</b></h4>
+        <h6 class="text-center " style="font-size: 35px;"><b>What They Say</b></h6>
+        <div class="testimonialbox shadow">
+            <div class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" style="padding-left: 10px;">
+                        <div class="row">
+                            <div class="col-md-7 ">
+                                <i class="fa fa-quote-left mb-3" style="font-size: 2rem;"></i>
+                                <p>“Ut dictum vehicula massa, ac pharetra leo tincidunt eu. Phasellus in tristique
+                                    magna, ac gravida leo. Integer sed lorem sapien. Ut viverra mauris sed lobortis
+                                    commodo.”</p>
+                                <h5 style="color: black; text-align: start; padding-top: 20px;"><b>George Lopez</b></h5>
+                                <p style="color:#43ba7f ; padding-top: 20px;"><b>Crypto Manager</b></p>
+                            </div>
+                            <div class="col-md-5">
+                                <img src="testimonials.jpg" alt="" srcset="" class="img-fluid" alt="George Lopez"
+                                    style="max-height: 300px;">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item " style="padding-left: 10px;">
+                        <div class="row">
+                            <div class="col-md-7 ">
+                                <i class="fa fa-quote-left mb-3" style="font-size: 2rem;"></i>
+                                <p>“Etiam id ligula risus. Fusce fringilla nisl nunc, nec rutrum lectus nec. In blandit
+                                    nibh dolor, at
+                                    rutrum leo accumsan porta. Nullam pulvinar eros porttitor condimentum tempus.”</p>
+                                <h5 style="color: #43ba7f; text-align: start; padding-top: 20px;"><b>Andrew Garfield</b>
+                                </h5>
+                                <p style="color: #43ba7f;padding-top: 20px;"><b>CTO of Mexant</b></p>
+                            </div>
+                            <div class="col-md-5">
+                                <img src="testimonials.jpg" alt="" class="img-fluid" alt="Andrew Garfield"
+                                    style="max-height: 300px;">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item" style="padding-left: 10px;">
+                        <div class="row">
+                            <div class="col-md-7 ">
+                                <i class="fa fa-quote-left mb-3" style="font-size: 2rem;"></i>
+                                <p>“Donec et nunc massa. Nullam non felis dignissim, dapibus turpis semper, vulputate
+                                    lorem. Nam
+                                    volutpat posuere tellus, in porttitor justo interdum nec. Aenean in dapibus risus,
+                                    in euismod
+                                    ligula. Aliquam vel scelerisque elit.” </p>
+                                <h5 style="color: black; text-align: start ; padding-top: 20px;"><b>David Eigenberg</b>
+                                </h5>
+                                <p style="color: #43ba7f;padding-top: 20px;"><b>CEO of Mexant</b></p>
+                            </div>
+                            <div class="col-md-5">
+                                <img src="testimonials.jpg" alt="" srcset="" class="img-fluid" alt="David Eigenberg" style="max-height: 300px;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- testimonial end  -->
+    <!-- footer start  -->
+    <div style="margin-top: 200px;">
+        <footer style="background-color: #212741; height: 300px; ">
+            <div class="container text-center ">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 " style="padding-top: 65px;">
+                    <div class="col"><img src="client.png" alt=""></div>
+                    <div class="col"><img src="client.png" alt=""></div>
+                    <div class="col"><img src="client.png" alt=""></div>
+                    <div class="col"><img src="client.png" alt=""></div>
+                </div>
+            </div>
+            <div style="margin-top: 100px; background-color: #091030; height: 100px;">
+                <p>
+                <div style="color: white; text-align: center;padding-top: 30px;">
+                    <p>Copyright © 2022 Mexant Co., Ltd. All Rights Reserved. <br>
+                        Designed by <span>TemplateMo</span></p>
+                </div>
+                </p>
+            </div>
+        </footer>
+    </div>
 </body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
 
 </html>
